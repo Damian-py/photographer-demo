@@ -73,3 +73,9 @@ dialog img{width:100%;height:100%;object-fit:contain}
  .bar button{padding:.8rem 1rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+.demo{background:var(--ink);color:var(--bg);padding:.55rem clamp(1rem,4vw,3.5rem);font-size:1rem}
+.law{padding:1.5rem clamp(1rem,4vw,3.5rem) 5rem;max-width:52rem}
+.law h1{font-size:clamp(2rem,4.3vw,3.4rem)}
+.law h2{font-size:1.5rem;margin:2.25rem 0 .4rem}
+.law p+p{margin-top:.8rem}

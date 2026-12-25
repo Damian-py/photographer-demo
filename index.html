@@ -6,9 +6,10 @@
 <meta name="robots" content="noindex">
 <title>Od svitu do tmy – fotenie vonku</title>
 <meta name="description" content="Ukážkový web fotografa: portréty, páry a krajina v prirodzenom svetle.">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body data-hour="3">
+<p class="demo">Toto je šablóna webu od Damian.V. Tento fotograf neexistuje. <a href="pravne.html">Viac o šablóne</a></p>
 <header class="top">
   <a class="name" href="#uvod">Od svitu do tmy</a>
   <nav aria-label="Hlavné menu"><a href="#fotky">Fotky</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a></nav>
@@ -46,6 +47,7 @@
 <section id="kontakt" class="wrap contact">
   <div><h2>Dohodnime si termín</h2><p class="lead">Napíšte, koho alebo čo chcete fotiť. Hodinu sme vyplnili podľa svetla, ktoré ste si vybrali hore.</p></div>
   <form id="form">
+    <p>Formulár je len ukážka a nič neodosiela.</p>
     <label>Meno<input name="name" autocomplete="name" required></label>
     <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
     <label>Hodina<select name="hour" id="pick"><option>5:00</option><option>8:00</option><option>12:00</option><option selected>18:00</option><option>20:00</option><option>23:00</option></select></label>
@@ -56,12 +58,13 @@
 </section>
 </main>
 <footer class="wrap">
-  <p>Toto je ukážkový web. Fotograf aj ceny sú vymyslené.</p>
+  <p>Šablónu vytvoril Damian.V, zatiaľ nie ako firma. Fotograf aj ceny sú vymyslené.</p>
   <p>Fotky z Unsplash: Aleksi Tappura, Alexander Shustov, Danka & Peter, Dietmar Becker, Dorothy Lin, Elias Carlsson, Gozha Net, Guillaume, Johnny Lam, Julie Geiger, Kenneth Thewissen, Linh Nguyen, Matteo Minelli, Matthew Skinner, Nicholas Swanson, Paul Jarvis, Vadim Sherbakov, Zwaddi.</p>
+  <p><a href="pravne.html">Súkromie, cookies a právne informácie</a></p>
 </footer>
 <dialog id="box" aria-label="Zväčšená fotka">
   <img alt=""><div class="bar"><button data-d="-1">Predošlá</button><button data-d="1">Ďalšia</button><button data-x>Zavrieť</button></div>
 </dialog>
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
