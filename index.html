@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Od svitu do tmy – fotenie vonku</title>
+<meta name="description" content="Ukážkový web fotografa: portréty, páry a krajina v prirodzenom svetle.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-hour="3">
+<header class="top">
+  <a class="name" href="#uvod">Od svitu do tmy</a>
+  <nav aria-label="Hlavné menu"><a href="#fotky">Fotky</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a></nav>
+</header>
+<main>
+<section id="uvod" class="hero">
+  <div class="stage" id="stage"><img class="on" src="img/177.jpg" alt="Turista s batohom v horskej doline v zlatom svetle"></div>
+  <div class="dial">
+    <h1>Vyberte si hodinu, ja prinesiem fotoaparát.</h1>
+    <p id="note" aria-live="polite">Nízke teplé slnko. Najlepší čas na portréty a páry.</p>
+    <div class="slider">
+      <label for="hour">Posuňte čas a svetlo sa zmení</label>
+      <input id="hour" type="range" min="0" max="5" step="1" value="3" aria-valuetext="18:00">
+      <div class="ticks" aria-hidden="true"><span>5:00</span><span>8:00</span><span>12:00</span><span>18:00</span><span>20:00</span><span>23:00</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fotky" class="wrap">
+  <h2>Jeden deň vo fotkách</h2>
+  <p class="lead">Zoradené od rána do noci. Kliknutím fotku zväčšíte.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="cennik" class="wrap">
+  <h2>Cenník</h2>
+  <dl class="prices">
+    <div><dt>Portrét vonku</dt><dd class="what">1 hodina, 15 upravených fotiek</dd><dd class="cost">90 €</dd></div>
+    <div><dt>Pár alebo rodina</dt><dd class="what">2 hodiny, 35 upravených fotiek</dd><dd class="cost">150 €</dd></div>
+    <div><dt>Celý deň</dt><dd class="what">Od rána do večera, 200 upravených fotiek</dd><dd class="cost">490 €</dd></div>
+  </dl>
+  <p class="lead">Ak v deň fotenia prší, termín zadarmo presunieme.</p>
+</section>
+
+<section id="kontakt" class="wrap contact">
+  <div><h2>Dohodnime si termín</h2><p class="lead">Napíšte, koho alebo čo chcete fotiť. Hodinu sme vyplnili podľa svetla, ktoré ste si vybrali hore.</p></div>
+  <form id="form">
+    <label>Meno<input name="name" autocomplete="name" required></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+    <label>Hodina<select name="hour" id="pick"><option>5:00</option><option>8:00</option><option>12:00</option><option selected>18:00</option><option>20:00</option><option>23:00</option></select></label>
+    <label>Správa<textarea name="msg" rows="4" required></textarea></label>
+    <button>Poslať správu</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="wrap">
+  <p>Toto je ukážkový web. Fotograf aj ceny sú vymyslené.</p>
+  <p>Fotky z Unsplash: Aleksi Tappura, Alexander Shustov, Danka & Peter, Dietmar Becker, Dorothy Lin, Elias Carlsson, Gozha Net, Guillaume, Johnny Lam, Julie Geiger, Kenneth Thewissen, Linh Nguyen, Matteo Minelli, Matthew Skinner, Nicholas Swanson, Paul Jarvis, Vadim Sherbakov, Zwaddi.</p>
+</footer>
+<dialog id="box" aria-label="Zväčšená fotka">
+  <img alt=""><div class="bar"><button data-d="-1">Predošlá</button><button data-d="1">Ďalšia</button><button data-x>Zavrieť</button></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
